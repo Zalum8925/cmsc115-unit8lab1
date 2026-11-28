@@ -70,19 +70,19 @@ they told me which sections failed, and what the actual/expected outcomes were.
 
 ## Which task was the easiest to fix? Why?
 -
-
+Task 2 was easiest for me, I only had to change sum to start at 0 and remove a less than sign.
 ## Which task was the most difficult? Why?
 -
-
+Task 1 was the hardest because it required changing more of the code overall.
 ## How did Git help you track your progress through the debugging process?
 -
-
+It allowed me to save the changes I made easily in a way that I can then access from somewhere else.
 ## Why is it important to make small, frequent commits when debugging code?
 -
-
+So that you can save the program in stages in case you break something later and need to go back to a version where everything was working again, or if your computer crashes and you hadn't saved in a while.
 ## What did you learn about using JUnit tests to guide debugging?
 -
-
+They are very useful to have when you know what the outcome should be so it can point out that theres an error.
 ---
 
 # Commit 5: Final Reflection
