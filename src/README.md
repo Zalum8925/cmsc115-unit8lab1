@@ -2,36 +2,36 @@
 
 ## Student Name
 Enter your name here.
-
+William Magden
 ## GitHub Repository URL
 Paste your GitHub repository URL here.
-
+https://github.com/Zalum8925/cmsc115-unit8lab1
 ---
 
 # Commit 1: Initial Commit
 
 ## What did you include in this commit?
 -
-
+The project files without any edits
 ## What was the purpose of this commit?
 -
-
+To start the project with all necessary files and show the progress that is made through editing them.
 ---
 
 # Commit 2: Task 1 (getGrade)
 
 ## Which tests in Task1Test were failing before your fix?
 -
-
+Both test grades and test edges were failing.
 ## What was the issue in the code?
 -
-
+There were two lines that had incorrect words like "Meets" and "Exceeds", and in the Buggy Program the errors were missing equal signs.
 ## What change did you make to fix it?
 -
-
+I changed the incorrect Meets/Exceeds nd added the equal signs in the buggy program.
 ## How did the tests help guide your fix?
 -
-
+They told me that there were errors and marked the section where the errors most likely were
 ---
 
 # Commit 3: Task 2 (sumEvenNumbers)
