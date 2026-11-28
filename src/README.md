@@ -38,16 +38,16 @@ They told me that there were errors and marked the section where the errors most
 
 ## Which tests in Task2Test were failing before your fix?
 -
-
+All three tests were failing
 ## What was the issue in the code?
 -
-
+The issues were that in Buggy Program the sum started with 1 and the for loop was set to go until i was less then or equal to the length of the list
 ## What change did you make to fix it?
 -
-
+I changed the sum to strat at 0 and for the for loop to go while i is less than the length of the list  
 ## How did the tests help guide your fix?
 -
-
+They told me which tests were still failing.
 ---
 
 # Commit 4: Task 3 (sumRange)
