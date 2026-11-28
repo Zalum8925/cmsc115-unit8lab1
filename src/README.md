@@ -89,6 +89,7 @@ They are very useful to have when you know what the outcome should be so it can 
 
 ## What did you complete or update before making this final commit?
 -
-
-## Why is it useful to document your work after completing a programming task?
+Nothing, I just made sure that everything was completed.
+## `Why is it useful to document your work after completing a programming task?`
 -
+It explains the changes made to a program, can help wit future maintenance/debugging, and helps others understand the reasoning behind the code and development decisions.
