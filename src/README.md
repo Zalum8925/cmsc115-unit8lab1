@@ -54,16 +54,16 @@ They told me which tests were still failing.
 
 ## Which tests in Task3Test were failing before your fix?
 -
-
+The reverse order failed
 ## What was the issue in the code?
 -
-
+the code is only set to run with the first number being smaller than the second.
 ## What change did you make to fix it?
 -
-
+I added to the sumRange an if statement that made it so if the first number is bigger than the second, then i is equal to the second number, and it loops while it is greater than or equal to the first number.
 ## How did the tests help guide your fix?
 -
-
+they told me which sections failed, and what the actual/expected outcomes were.
 ---
 
 # Overall Reflection
